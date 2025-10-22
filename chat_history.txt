@@ -1,0 +1,24 @@
+[2025-10-22 12:48:27] You: Hey help me make my mood good
+[2025-10-22 12:48:27] ChatZero: Hey Huzaifa Hassan!
+[2025-10-22 12:48:31] You: Yess
+[2025-10-22 12:48:31] ChatZero: Didn’t catch that, Huzaifa Hassan.
+[2025-10-22 12:48:51] You: i'm so happy today
+[2025-10-22 12:48:51] ChatZero: Keep smiling, Huzaifa Hassan!
+[2025-10-22 12:48:58] You: Oh thanks
+[2025-10-22 12:48:58] ChatZero: Hmm?
+[2025-10-22 12:49:03] You: yes?
+[2025-10-22 12:49:03] ChatZero: Didn’t catch that, Huzaifa Hassan.
+[2025-10-22 12:49:14] You: what's your name?
+[2025-10-22 12:49:14] ChatZero: Didn’t catch that, Huzaifa Hassan.
+[2025-10-22 12:51:11] You: Hey
+[2025-10-22 12:51:11] ChatZero: Nice seeing you, Huzaifa Hassan!
+[2025-10-22 12:51:24] You: What's your name?
+[2025-10-22 12:51:24] ChatZero: I’m ChatZero — the code who listens.
+[2025-10-22 12:51:31] You: Ohh nice
+[2025-10-22 12:51:31] ChatZero: Can you explain that a bit?
+[2025-10-22 12:51:46] You: I'm saying you have a nice name
+[2025-10-22 12:51:46] ChatZero: Interesting… go on, Huzaifa Hassan.
+[2025-10-22 12:52:06] You: can you tell me how can i made my mood good
+[2025-10-22 12:52:06] ChatZero: Good vibes, Huzaifa Hassan!
+[2025-10-22 12:56:33] You: & C:/Python313/python.exe "c:/Users/zuhaib/Desktop/Project 7/mini_ai_assistant.py"
+[2025-10-22 12:56:33] ChatZero: Can you explain that a bit?

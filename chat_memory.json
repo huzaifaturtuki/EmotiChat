@@ -1,0 +1,39 @@
+{
+  "name": "Huzaifa Hassan",
+  "mood": "feeling_positive",
+  "last_mood": "positive",
+  "history": [
+    {
+      "role": "user",
+      "text": "Good"
+    },
+    {
+      "role": "bot",
+      "text": "That's awesome, Huzaifa Hassan! What specifically made you feel good today?"
+    },
+    {
+      "role": "user",
+      "text": "yes"
+    },
+    {
+      "role": "user",
+      "text": "I went to the gym today"
+    },
+    {
+      "role": "user",
+      "text": "okay"
+    },
+    {
+      "role": "bot",
+      "text": "Okay, steady vibes. Want something to spice up your day \u2014 a joke, tip, or a quick question?"
+    },
+    {
+      "role": "user",
+      "text": "Yes"
+    },
+    {
+      "role": "bot",
+      "text": "Good energy. Tell me more about what's going well."
+    }
+  ]
+}
